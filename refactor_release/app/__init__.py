@@ -1,0 +1,2 @@
+"""Feishu budget bot package."""
+
